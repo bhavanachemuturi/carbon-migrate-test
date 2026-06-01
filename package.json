@@ -1,0 +1,28 @@
+{
+  "name": "ibm-financial-dashboard",
+  "version": "1.0.0",
+  "description": "IBM Financial Dashboard built with Carbon Design System",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@carbon/charts": "^0.41.90",
+    "@carbon/charts-react": "^0.41.90",
+    "carbon-components": "^10.58.12",
+    "carbon-components-react": "^7.59.29",
+    "carbon-icons": "^7.0.7",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.0",
+    "@types/react-dom": "^17.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "sass": "^1.83.0",
+    "vite": "^6.0.3"
+  }
+}

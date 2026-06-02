@@ -37,3 +37,7 @@ coverage/
 .cache/
 
 # Made with Bob
+.carbon-migration/
+.bob/
+CLAUDE.md
+AGENTS.md
